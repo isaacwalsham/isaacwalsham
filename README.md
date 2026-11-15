@@ -11,7 +11,7 @@ Node.js and Express REST API Â· PostgreSQL on Supabase with row-level security Â
 
 ### Final-year project
 
-A continuous, explainable machine learning score for how processed a UK food product is, supervised by Dr Wenjia Wang. The standard NOVA system sorts food into four rigid groups; this replaces that with a score, and explains every one it gives. Decision trees, gradient boosting and a fine-tuned DistilBERT model, explained with SHAP.
+A continuous, explainable machine learning score for how processed a UK food product is, supervised by Dr Wenjia Wang. The standard NOVA system sorts food into four rigid groups; this replaces that with a score, and explains every one it gives. Decision trees, gradient boosting and a fine-tuned DistilBERT model, explained with SHAP. In progress, due May 2027.
 
 ### Search engine
 
