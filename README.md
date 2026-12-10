@@ -9,9 +9,15 @@ Node.js and Express REST API Â· PostgreSQL on Supabase with row-level security Â
 
 [physiquepilot.com](https://physiquepilot.com)
 
+### Sign-language board game
+
+A strategy game you play against the computer by signing letters to a webcam, built in a team of four for our Artificial Intelligence module. I was responsible for the data pipeline, the k-nearest neighbours classifier, comparing the team's four models, and two of the computer opponents (alpha-beta and Monte Carlo tree search). The final model reads signs from people it has never seen with 79% accuracy across 26 letters.
+
+<img src="sign-language-game.gif" width="360" alt="Isaac signs the letters S and F to a webcam, and the game plays the matching squares">
+
 ### Final-year project
 
-A continuous, explainable machine learning score for how processed a UK food product is, supervised by Dr Wenjia Wang. The standard NOVA system sorts food into four rigid groups; this replaces that with a score, and explains every one it gives. Decision trees, gradient boosting and a fine-tuned DistilBERT model, explained with SHAP. In progress, due May 2027.
+Designing a system that suggests realistic, healthier ingredient swaps for a given meal, supervised by Dr Wenjia Wang. It will link ingredients to a food ontology, then compare a simple baseline with embedding and graph-based models. In progress, due May 2027.
 
 ### Search engine
 
