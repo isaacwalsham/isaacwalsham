@@ -3,7 +3,7 @@ Final-year Computer Science student at the University of East Anglia, and founde
 ### Physique Pilot
 
 A subscription-based bodybuilding app for people training with physique and strength goals. Live on the web, the App Store and Google Play.
-Runner-up for the UEA Commercial Enterprise Award.
+Runner-up for the UEA Commercial Entrepreneurship Award.
 
 Node.js and Express REST API · PostgreSQL on Supabase with row-level security · React · Capacitor for iOS and Android · ten native Swift plugins · Stripe and Apple In-App Purchase billing
 
@@ -13,7 +13,7 @@ Node.js and Express REST API · PostgreSQL on Supabase with row-level security �
 
 A strategy game you play against the computer by signing letters to a webcam, built in a team of four for our Artificial Intelligence module. I was responsible for the data pipeline, the k-nearest neighbours classifier, comparing the team's four models, and two of the computer opponents (alpha-beta and Monte Carlo tree search). The final model reads signs from people it has never seen with 79% accuracy across 26 letters.
 
-<img src="sign-language-game.gif" width="360" alt="Isaac signs the letters S and F to a webcam, and the game plays the matching squares">
+<img src="sign-language-game.gif" width="360" alt="Isaac signs letters to a webcam, and the game plays the matching squares">
 
 [isaacwalsham/sign-language-game](https://github.com/isaacwalsham/sign-language-game)
 
