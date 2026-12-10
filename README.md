@@ -15,6 +15,8 @@ A strategy game you play against the computer by signing letters to a webcam, bu
 
 <img src="sign-language-game.gif" width="360" alt="Isaac signs the letters S and F to a webcam, and the game plays the matching squares">
 
+[isaacwalsham/sign-language-game](https://github.com/isaacwalsham/sign-language-game)
+
 ### Final-year project
 
 Designing a system that suggests realistic, healthier ingredient swaps for a given meal, supervised by Dr Wenjia Wang. It will link ingredients to a food ontology, then compare a simple baseline with embedding and graph-based models. In progress, due May 2027.
