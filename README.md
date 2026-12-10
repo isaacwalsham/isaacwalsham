@@ -7,7 +7,9 @@ Runner-up for the UEA Commercial Entrepreneurship Award.
 
 Node.js and Express REST API · PostgreSQL on Supabase with row-level security · React · Capacitor for iOS and Android · ten native Swift plugins · Stripe and Apple In-App Purchase billing
 
-[physiquepilot.com](https://physiquepilot.com)
+<img src="physique-pilot.png" width="640" alt="Three Physique Pilot screens: the dashboard, logging a set, and the meal plan">
+
+[physiquepilot.com](https://physiquepilot.com) · [App Store](https://apps.apple.com/gb/app/physique-pilot/id6777652290) · [Google Play](https://play.google.com/store/apps/details?id=com.physiquepilot.app)
 
 ### Sign-language board game
 
